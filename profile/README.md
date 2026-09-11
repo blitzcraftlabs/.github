@@ -40,6 +40,6 @@ with a particular interest in:
 
 ### BlitzCraft Labs
 
-Founded in 2026. Rebuilt for the long term.
+Founded in 2024. Rebuilt for the long term.
 
 [blitzcraftlabs.com](https://blitzcraftlabs.com)
